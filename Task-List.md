@@ -2,9 +2,9 @@ There are three approaches essentially that can be followed to improve the accur
 
 1.Post-processing
   There are 3 approaches that we tried for achieving a good accuracy -
-  a. Median filtering
-  b. Dilation and erosion
-  c. Making use of segment information along with dynamic programming 
+  * Median filtering
+  * Dilation and erosion
+  * Making use of segment information along with dynamic programming 
 
 2.Classifiers 
   Changing classifiers and parameter tuning.
